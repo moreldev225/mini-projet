@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Description de votre page">
+    <meta name="keywords" content="mots-clés, séparés, par, virgules">
+    <meta name="author" content="Votre Nom">
+    <title>Mon Template Professionnel</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">MonSite</div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#a-propos" class="nav-link">À propos</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="accueil">
+        <div class="hero-container">
+            <h1>Bienvenue sur Mon Template</h1>
+            <p>Un template moderne, responsive et prêt à l'emploi pour vos projets web</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="#services" class="btn btn-primary">Découvrir</a>
+                <a href="#contact" class="btn btn-secondary">Nous contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section" id="services">
+        <div class="container">
+            <h2 class="section-title">Nos Services</h2>
+            <p class="section-subtitle">Des solutions adaptées à vos besoins pour faire grandir votre projet</p>
+            
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-icon">🚀</div>
+                    <h3 class="card-title">Performance</h3>
+                    <p class="card-text">Des solutions optimisées pour une expérience utilisateur rapide et fluide.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🎨</div>
+                    <h3 class="card-title">Design Moderne</h3>
+                    <p class="card-text">Interface élégante et intuitive qui s'adapte à tous les écrans.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">🔒</div>
+                    <h3 class="card-title">Sécurité</h3>
+                    <p class="card-text">Protection maximale de vos données et de votre vie privée.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- A PROPOS SECTION -->
+    <section class="section" id="a-propos" style="background: white;">
+        <div class="container">
+            <h2 class="section-title">À Propos</h2>
+            <div class="grid grid-2">
+                <div>
+                    <h3 class="text-gradient" style="font-size: 2rem; margin-bottom: 1rem;">Notre Mission</h3>
+                    <p style="color: var(--text-gray); line-height: 1.8; font-size: 1.1rem;">
+                        Nous créons des solutions web innovantes et performantes pour transformer vos idées en réalité. 
+                        Notre équipe passionnée met tout en œuvre pour vous offrir la meilleure expérience possible.
+                    </p>
+                    <p style="color: var(--text-gray); line-height: 1.8; font-size: 1.1rem; margin-top: 1rem;">
+                        Avec des années d'expérience et une expertise technique pointue, nous sommes votre partenaire 
+                        de confiance pour tous vos projets digitaux.
+                    </p>
+                </div>
+                <div>
+                    <div class="card" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white;">
+                        <h3 style="color: white; margin-bottom: 1.5rem;">Nos Valeurs</h3>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0;">✓</span>
+                                Innovation continue
+                            </li>
+                            <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0;">✓</span>
+                                Qualité exceptionnelle
+                            </li>
+                            <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0;">✓</span>
+                                Satisfaction client
+                            </li>
+                            <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative;">
+                                <span style="position: absolute; left: 0;">✓</span>
+                                Transparence totale
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-nous</h2>
+            <p class="section-subtitle">Une question ? Un projet ? N'hésitez pas à nous écrire !</p>
+            
+            <div style="max-width: 600px; margin: 0 auto;">
+                <div class="card">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Nom complet</label>
+                            <input type="text" id="name" class="form-input" placeholder="Votre nom" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="email">Email</label>
+                            <input type="email" id="email" class="form-input" placeholder="votre@email.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="subject">Sujet</label>
+                            <select id="subject" class="form-select" required>
+                                <option value="">Choisissez un sujet</option>
+                                <option value="info">Demande d'information</option>
+                                <option value="projet">Nouveau projet</option>
+                                <option value="support">Support technique</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="message">Message</label>
+                            <textarea id="message" class="form-textarea" placeholder="Votre message..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white;">
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>MonSite</h3>
+                <p style="color: rgba(255,255,255,0.7); margin-top: 1rem;">
+                    Votre partenaire de confiance pour des solutions web innovantes et performantes.
+                </p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Liens Rapides</h3>
+                <ul class="footer-links">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#a-propos">À propos</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul class="footer-links">
+                    <li>📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d9bab6b7adb8baad99b4b6b7aab0adbcf7bab6b4">[email&#160;protected]</a></li>
+                    <li>📱 +225 0585145954</li>
+                    <li>📍 abidjan, plateau</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Suivez-nous</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; "L’informatique développe logique et créativité."
+.</p>
+        </div>
+    </footer>
+
+    <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    // Formulaire
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const formData = {
+            name: document.getElementById('name').value,
+            email: document.getElementById('email').value,
+            subject: document.getElementById('subject').value,
+            message: document.getElementById('message').value
+        };
+
+        console.log(formData);
+        alert('Merci pour votre message !');
+        this.reset();
+    });
+
+    // Animation au scroll
+    const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.card').forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(30px)';
+        card.style.transition = 'all 0.6s ease';
+        observer.observe(card);
+    });
+</script>
